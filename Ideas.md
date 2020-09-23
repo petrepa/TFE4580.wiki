@@ -1,3 +1,4 @@
+## Different Ideas
 ### Occlusion
 Find out what the level of occlusion has to say for the QoE in AR
 
@@ -16,3 +17,6 @@ How different types of interactions with virtual objects (VO) affect QoE. Is the
 
 ### Text vs audio instructions 
 How text and audio instructions each maybe affect the QoE differently. Text take up a bit of the screen, and might remove the immersion, but audio might be easily missed and have to be repeated. 
+
+## Final idea
+In this project, we'll focus on the problem of occlusion in AR. If possible we'll try to adapt this research area to other systems than mobile AR, such as HMU AR (MR) and VR.
