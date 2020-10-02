@@ -1,4 +1,14 @@
-# Research Questions
+# Litterature List
+1. [Comparing Wheather Data in Display Environments to Measure Impact of QoE: VR vs. Display](https://github.com/petrepa/TFE4580/blob/master/readmes/litterature_review/comparing_wheater_data_in_display_environments.md)
+2. [Mobile AR for Flood Visualisation in Urban Riverside Landscape](https://github.com/petrepa/TFE4580/blob/master/readmes/litterature_review/mobile_ar_for_flood_visualisation.md)
+3. [Reducing the Cognitive Load of Decision-Makers in Emergency Management through AR](https://github.com/petrepa/TFE4580/blob/master/readmes/litterature_review/reducing_the_cognitive_load.md)
+4. [A Physiology-based QoE Comparison of Interactive AR, VR and tablet-based apps](https://github.com/petrepa/TFE4580/blob/master/readmes/litterature_review/physiology_based_qoe.md)
+5. [Comperative Experiments on Simulated Tornados Experience _(STE)_ via VR and AR](https://github.com/petrepa/TFE4580/blob/master/readmes/litterature_review/comperative_experiments_on_simulated_tornados.md)
+6. [A QoE Evaluation of an Augmented Reality Procedure Asstance Application](https://github.com/petrepa/TFE4580/blob/master/readmes/litterature_review/qoe_evaluation_of_an_ar.md)
+7. [Mobile AR for Flood Visualisation](https://github.com/petrepa/TFE4580/blob/master/readmes/litterature_review/MAR_for_flood_visualisation.md)
+
+
+## Research Questions
 
 ### Comparing Wheather Data in Display Environments to Measure Impact of QoE: VR vs. Display
 __RQ1:__ To what extend do a VR environment affect the users QoE when analysing data?  
