@@ -7,7 +7,8 @@ In this repository, we will document everything related to the project. We will 
 
 ## Realism
 [Design Guide Lines for AR with Google](https://designguidelines.withgoogle.com/ar-design/content/realism.html#realism-lighting)
-Key take aways for realism:
+
+**Key takeaways for realism:**
 - Modeling sizes
   - Create objects to be life sized
 - Texturing
