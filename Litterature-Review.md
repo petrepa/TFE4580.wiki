@@ -6,6 +6,7 @@
 5. [Comperative Experiments on Simulated Tornados Experience _(STE)_ via VR and AR](https://github.com/petrepa/TFE4580/blob/master/readmes/litterature_review/comperative_experiments_on_simulated_tornados.md)
 6. [A QoE Evaluation of an Augmented Reality Procedure Asstance Application](https://github.com/petrepa/TFE4580/blob/master/readmes/litterature_review/qoe_evaluation_of_an_ar.md)
 7. [Mobile AR for Flood Visualisation](https://github.com/petrepa/TFE4580/blob/master/readmes/litterature_review/MAR_for_flood_visualisation.md)
+8. [Interaction with Complex Data Inside VR](https://github.com/petrepa/TFE4580/blob/master/readmes/litterature_review/interaction_with_complex_data_inside_virtual_reality.md)
 
 
 ## Research Questions
