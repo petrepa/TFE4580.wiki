@@ -28,5 +28,10 @@ The API uses a depth-from-motion algortihm to create depth maps. This data is wr
 #### Accuracy of readings 
 The Depth API is providing data from 0 to 8 meters, but works the best between 0.5 meters and 5 meters. The error increases quadratically with the distance from the camera. 
 
-### Alternatuve uses of the Depth API
-* 
+### Alternative uses of the Depth API
+* Collisions: virtual objects can bounce off of real world elements
+* Measure distance
+* Manipulate lighting in a scene
+* Re-texture real world objects (floor to water for example)
+* Manipulate depth of field
+* Add environmental effects
