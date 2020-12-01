@@ -46,6 +46,9 @@ Usefullness of MOS is often debated due to inherent limitation of measurements i
 
 Subjective quality evaluation requires a lot of human resources and can be time consuming. Objective ecaluation methods gives faster results, but require dedicated computing resources.
 
+## Self Assessment Manikin
+![SAM illustrations](https://www.researchgate.net/profile/Maria_Grabe/publication/227603901/figure/fig1/AS:693219662770182@1542287855826/The-Self-Assessment-Manikin-SAM-Measure-Scales-valence-arousal-and-dominance-pole.png)
+
 # Survey
 ### Demographic questionnaire
 Will gather information about the participant before the experiment ([form](https://forms.gle/hUS7RG1emXu6o8j78))
