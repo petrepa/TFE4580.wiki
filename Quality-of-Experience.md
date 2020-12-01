@@ -6,16 +6,45 @@
 >respect to the utility and / or enjoyment of the application or service
 >in the light of the user’s personality and current state."
 
+##### Multidisciplinary field based on:
+- Social psychology
+- Cognitive science
+- Economics
+- Engineering service
+
+Focuses on understanding overall human quality requirements.
+
 # Influencing factors 
 ###### [Factors influencing quality of experience](https://sci-hub.se/10.1007/978-3-319-02681-7_4)
 - Human (HIF)
     - Low Level: age, physical, emotional, mental constitution
     - High Level: previous knowledge, prior
 - System (SIF)
-    - Content, media, network, device
-    - Bandwidth, screen size, audio, frame rate
+    - Content
+    - Media
+        - Enconding, resolution, sample rate
+    - Network
+        - Bandwidth, delay, jitter
+    - Device
+        - Screen size, resolution, frame rate, audio
 - Context (CIF)
-    - Physical, social, task, temporal, technical, relations, location
+    - Physical
+        - Location and space
+    - Social
+        - Inter-personal relations during experience
+    - Task
+       - Multitasking, interruptions, task type
+    - Temporal
+       - Time of day, frequency of use
+    - Technical
+       - Relationship between systems
+
+# Measurement
+## Mean Opinion Score (MOS)
+Widely used for quality of media signals.
+Usefullness of MOS is often debated due to inherent limitation of measurements in a single scalar value.
+
+Subjective quality evaluation requires a lot of human resources and can be time consuming. Objective ecaluation methods gives faster results, but require dedicated computing resources.
 
 # Survey
 ### Demographic questionnaire
