@@ -11,6 +11,33 @@ Key features of ARCore:
 * Augmented Images
 * Cloud Anchors
 
+## How ARCore works
+* Tracks postition of the device.
+    * Camera: identifying interesting points (features). Tracking these points, in combo with the device's intertial sensors
+    * Determines the position and orientation of the device
+* Detection of flat surfaces
+* Estimation of the average lighting in the area
+* Can by the understading place virtual objects, annotations, other info into the real world
+
+**Motion Tracking**
+* Uses SLAM algorithm
+* Tracking feature points
+* Visuals combined with intertial -> *pose* (position and orientation) relative to the world
+    * Virtual objects can be rednered from the correct perspective -> virtual object appear as parts of the real world
+
+**Environmental Understanding**
+* Looks for clusters of feature points that appear to lie on common horizontal or vertical surface -> planes
+* ARCore finds the boundaries of the planes
+* Enables you to place virtual objects resting on flat surfaces
+* Flat surfaces without texture/features (white walls f.ex) is hard to detect. 
+
+**Depth Understanding**
+* Can create depth maps
+    * Images contain data about the distance between planes from a given point
+    * Only using RGB camera
+        * Can be supported by additional time-of-flight sensors
+* Virtual objects can collide with virtual objects and be occluded
+
 ## Depth API
 Uses RGB camera to create [depth maps](https://en.wikipedia.org/wiki/Depth_map). The depth map enables us to place virtual objects in fornt of or behind real world objects. 
 
