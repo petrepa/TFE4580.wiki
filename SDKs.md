@@ -1,3 +1,12 @@
+# AR Foundation
+* Augmented reality platform developed by Unity
+* Cross platform compatibility. AR Foundation must be supplemented by the target platform packages
+    * ARCore XR Plugin (Android)
+    * ARKit XR Plugin (iOS)
+    * Magic Leap XR Plugin (Magic Leap)
+    * Windows XR Plugin (HoloLens)
+* A set of MonoBehaviours and APIs 
+
 # ARCore
 [ARCore](https://developers.google.com/ar/develop) provides two different SDKs for using Unity to develop AR apps for Android
 1. AR Foundation with ARCore XR Plugin and ARCore extensions
