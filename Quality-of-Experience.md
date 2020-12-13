@@ -54,6 +54,15 @@ Subjective quality evaluation requires a lot of human resources and can be time 
 ## Self Assessment Manikin
 ![SAM illustrations](https://www.researchgate.net/profile/Maria_Grabe/publication/227603901/figure/fig1/AS:693219662770182@1542287855826/The-Self-Assessment-Manikin-SAM-Measure-Scales-valence-arousal-and-dominance-pole.png)
 
+* Non-verbal pictorial assessment technique
+    * Therefore not language dependent and suited for children and people with language disorders
+* Measures pleasure, arousal and dominance 
+* Persons affective reaction
+* Can be used as a replacement for the Semantic Differential scale (18 ratings vs only 3)
+    * Gave similar results for pleasure and arousal
+    * Dominance response suggest that SAM may better track personal response 
+* Inexpensive and easy
+
 # Survey
 ### Demographic questionnaire
 Will gather information about the participant before the experiment ([form](https://forms.gle/hUS7RG1emXu6o8j78))
