@@ -46,6 +46,11 @@ Usefullness of MOS is often debated due to inherent limitation of measurements i
 
 Subjective quality evaluation requires a lot of human resources and can be time consuming. Objective ecaluation methods gives faster results, but require dedicated computing resources.
 
+**Prone to misuse or misinterpretation**
+* Design of subjective experiments on media quality have important influence
+* Objective media quality metrics rely oon data from the subjective experiments for tuning and validation
+* Can be challeging to make meaningful measurements and interpret the results correctly
+
 ## Self Assessment Manikin
 ![SAM illustrations](https://www.researchgate.net/profile/Maria_Grabe/publication/227603901/figure/fig1/AS:693219662770182@1542287855826/The-Self-Assessment-Manikin-SAM-Measure-Scales-valence-arousal-and-dominance-pole.png)
 
