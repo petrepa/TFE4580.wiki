@@ -1,10 +1,31 @@
 # Introduction
 * Natural hazards are an increasing problem for our planet
 * We need to be better prepared for these and know what to do
+* [World of Wild Waters](https://www.woww.no), a [NTNU](https://www.ntnu.edu) initiative, research how we can use immersive simulations to better prepare
+    * As a part of this we research different aspects of immersion in AR and how they affect Quality of Experience, more specifically take a look at how occlusion impacts Quality of Experience
 
 
 # Background
+* Motivated by the desire to be better able to handle natural hazards
+* Take a look at what
+    * Immersion
+    * Realism in AR
+    * Quality of Experience
+* Related work and research that has already been done in regards of occlusion, Quality of Experience, flood visualization, immersive environemnts vs. desktop and the impact of augmented reality
+
+
 # System Design
+### Research Question
+> **RQ:** How will the level of occlusion affect the QoE in a Mobile Augmented Reality application?
+
+### Hypotheses
+| Hypothesis  | Explanation |
+|-------------|-------------|
+| H<sub>0</sub> | Proper occlusion will increase the QoE in a MAR application     |
+| H<sub>1</sub> | Proper occlusion will not increase the QoE in a MAR application |
+
+
+
 # Results
 Can be found in the [data analysis jupyter notebook](https://github.com/petrepa/TFE4580/blob/master/Data%20Analysis/TFE4580_questionnaire_data_analysis.ipynb)
 # Discussion
