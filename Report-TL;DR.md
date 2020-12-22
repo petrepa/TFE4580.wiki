@@ -18,6 +18,19 @@
 ### Research Question
 > **RQ:** How will the level of occlusion affect the QoE in a Mobile Augmented Reality application?
 
+### Experimental Design
+Augmented reality application designed in Unity with ARCore's APIs.
+![Application flow](https://github.com/petrepa/TFE4580/blob/master/readmes/media/application_flow.png)
+
+1. Participants is first met with screen (a), and will be instructed to choose either environment 1 or 2
+2. Participants completes the tasks guiding them to the end goal of experiencing occlusion as demonstrated in 
+
+#### Environment Difference
+Environment 1 has an occlusion algorithm component enable, while environment 2 does not. 
+Environemnt 1          |  Environmnet 2
+:-------------------------:|:-------------------------:
+![](https://github.com/petrepa/TFE4580/blob/master/readmes/media/occlusion_env_1.png)  |  ![](https://github.com/petrepa/TFE4580/blob/master/readmes/media/occlusion_env_2.png)
+
 ### Hypotheses
 | Hypothesis  | Explanation |
 |-------------|-------------|
