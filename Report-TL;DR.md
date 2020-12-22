@@ -24,6 +24,14 @@
 | H<sub>0</sub> | Proper occlusion will increase the QoE in a MAR application     |
 | H<sub>1</sub> | Proper occlusion will not increase the QoE in a MAR application |
 
+## Experimental Design
+A number of participants were gathered to test the system
+
+### Pre-Testing Questionnaire
+Before testing, the participants filled out a [pre-testing questionnaire](https://github.com/petrepa/TFE4580/blob/master/Data%20Analysis/Questionnaire%20Copies/pre_testing_questionnaire.pdf), mapping their demographic and previous experience
+
+### Post-Testing Questionnaire
+After testing, the participants filled out a [post-testing questionnaire](https://github.com/petrepa/TFE4580/blob/master/Data%20Analysis/Questionnaire%20Copies/post_testing_questionnaire.pdf), mapping their emotions, feel for usability, immersion and overall experience using the experimental application.
 
 
 # Results
