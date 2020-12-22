@@ -1,4 +1,8 @@
 # Introduction
+* Natural hazards are an increasing problem for our planet
+* We need to be better prepared for these and know what to do
+
+
 # Background
 # System Design
 # Results
