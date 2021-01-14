@@ -27,7 +27,7 @@ Augmented reality application designed in Unity with ARCore's APIs.
 
 #### Environment Difference
 Environment 1 has an occlusion algorithm component enable, while environment 2 does not. 
-Environemnt 1          |  Environmnet 2
+Environment 1          |  Environment 2
 :-------------------------:|:-------------------------:
 ![](https://github.com/petrepa/TFE4580/blob/master/readmes/media/occlusion_env_1.png)  |  ![](https://github.com/petrepa/TFE4580/blob/master/readmes/media/occlusion_env_2.png)
 
