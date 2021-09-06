@@ -27,7 +27,7 @@ Augmented reality application designed in Unity with ARCore's APIs.
 
 #### Environment Difference
 Environment 1 has an occlusion algorithm component enable, while environment 2 does not. 
-Environment 1          |  Environment 2
+|Environment 1          |  Environment 2|
 :-------------------------:|:-------------------------:
 ![](https://github.com/petrepa/TFE4580/blob/master/readmes/media/occlusion_env_1.png)  |  ![](https://github.com/petrepa/TFE4580/blob/master/readmes/media/occlusion_env_2.png)
 
@@ -51,3 +51,18 @@ After testing, the participants filled out a [post-testing questionnaire](https:
 Can be found in the [data analysis jupyter notebook](https://github.com/petrepa/TFE4580/blob/master/Data%20Analysis/TFE4580_questionnaire_data_analysis.ipynb)
 # Discussion
 # Conclusion
+
+***
+
+# Final result on the project
+The project ended up with receiving the final grade of **B**.
+
+The feedback were as follows (in norwegian):
+```
+Oppgaven er godt gjennomført og er en meget god presentasjon.
+
+Problemstillingen er forholdsvis enkel og presentasjonen er framført med en noe "kort" språkbruk og form.
+Alle elementer er beskrevet og diskutert, men det mangler noe på sammenhengen mellom delen og mer utfyllende tekst. 
+Dette er spesielt tydelig i innledningen. 
+For å bli bedre må denne begynne med en breder kontekst som setter problemet inn i en større sammenheng før man dukker ned på detajnivå.
+```
